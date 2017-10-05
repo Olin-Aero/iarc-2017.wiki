@@ -6,3 +6,4 @@ Usage Instructions:
 3. Run the command catkin_make from inside your catkin workspace.
 4. Run the command roslaunch apriltags_ros example.launch to start the rosnode.
 5. Run the command rosrun rqt_gui rqt_gui, select Plugins > Visualization > Image View, and set the topic to /tag_detections_image to see the output.
+6. The topic /tag_detections_pose contains a geometry_msgs/PoseArray of all visible April tags.
