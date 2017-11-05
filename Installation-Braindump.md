@@ -2,7 +2,7 @@
 
 - We use ROS Kinetic Kame
 - IARC repo must be placed inside of a [catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace) (e.g. `~/catkin_ws`)
-    - Remember to run `source devel/setup.bash` after you `catkin_make`, otherwise you won't have the right package path environment variables!
+    - run `source devel/setup.bash` after you `catkin_make`, otherwise you won't have the right package path environment variables!
 - Additional ROS Packages:
 ```
 sudo apt-get install ros-kinetic-teleop-twist-keyboard
