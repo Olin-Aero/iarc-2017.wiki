@@ -8,3 +8,4 @@
 sudo apt-get install ros-kinetic-teleop-twist-keyboard
 sudo apt-get install ros-kinetic-ardrone-autonomy
 ```
+- Clone the iarc repo into the `src` folder of your catkin workspace (e.g. `~/catkin_ws/src`)
