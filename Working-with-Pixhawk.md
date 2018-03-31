@@ -8,5 +8,11 @@
   - SERIAL2_BAUD = 921 so the Pixhawk can communicate with the onboard computer at 921600 baud.
   - LOG_BACKEND_TYPE = 3 if you are using APSync to stream the dataflash log files to the computer
   NOTE: don't just plug into the pixhawk's USB because that disables battery warnings
+- 
+call service `/mavros/set_mode custom_mode: "Guided_nogps"` to change mode
+call service `/mavros/cmd/arming value: "true"` to arm
+publish to topic `/mavros/setpoint_raw/attitude` to set values
+
+`rosservice call /mavros/set_stream_rate 0 10 1` to set data rate to 10 hz
 
 [Mavros ROS documentation](http://wiki.ros.org/mavros#mavros.2BAC8-Plugins.sys_status)
